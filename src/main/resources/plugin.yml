@@ -1,0 +1,90 @@
+name: KuzyaCore
+version: 1.0.0
+main: ru.kuzya.core.KuzyaCore
+api-version: '1.21'
+description: Базовые команды, баны/муты, ваниш, обмен, защита новичков
+softdepend: [KuzyaShop, LuckPerms, AuthMe]
+commands:
+  gmc:
+    description: "Креатив"
+    usage: "/gmc [ник]"
+  gms:
+    description: "Выживание"
+    usage: "/gms [ник]"
+  gma:
+    description: "Приключение"
+    usage: "/gma [ник]"
+  gmsp:
+    description: "Наблюдатель"
+    usage: "/gmsp [ник]"
+  gm:
+    description: "Режим игры"
+    usage: "/gm <0-3> [ник]"
+  speed:
+    description: "Скорость"
+    usage: "/speed <1-10>"
+  fly:
+    description: "Полёт"
+    usage: "/fly [ник]"
+  heal:
+    description: "Вылечить"
+    usage: "/heal [ник]"
+  feed:
+    description: "Накормить"
+    usage: "/feed [ник]"
+  tp:
+    description: "Телепорт"
+    usage: "/tp <ник>"
+  tphere:
+    description: "Телепорт игрока к себе"
+    usage: "/tphere <ник>"
+  vanish:
+    description: "Ваниш"
+    aliases: [v]
+    usage: "/vanish"
+  ban:
+    description: "Бан навсегда"
+    usage: "/ban <ник> [причина]"
+  tempban:
+    description: "Временный бан"
+    usage: "/tempban <ник> <срок> [причина]"
+  unban:
+    description: "Разбан"
+    usage: "/unban <ник>"
+  mute:
+    description: "Мут навсегда"
+    usage: "/mute <ник> [причина]"
+  tempmute:
+    description: "Временный мут"
+    usage: "/tempmute <ник> <срок> [причина]"
+  unmute:
+    description: "Снять мут"
+    usage: "/unmute <ник>"
+  kick:
+    description: "Кик"
+    usage: "/kick <ник> [причина]"
+  trade:
+    description: "Безопасный обмен"
+    aliases: [обмен]
+    usage: "/trade <ник>"
+  pvp:
+    description: "Защита новичка от PvP"
+    usage: "/pvp"
+  kcore:
+    description: "Управление KuzyaCore"
+    usage: "/kcore"
+permissions:
+  kcore.admin: {default: op}
+  kcore.gm: {default: op}
+  kcore.speed: {default: op}
+  kcore.fly: {default: op}
+  kcore.heal: {default: op}
+  kcore.tp: {default: op}
+  kcore.vanish: {default: op}
+  kcore.vanish.see: {default: op}
+  kcore.ban: {default: op}
+  kcore.unban: {default: op}
+  kcore.tempban: {default: op}
+  kcore.mute: {default: op}
+  kcore.kick: {default: op}
+  kcore.cmdbypass: {default: op}
