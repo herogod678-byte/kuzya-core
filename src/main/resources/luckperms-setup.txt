@@ -1,0 +1,60 @@
+# Автонастройка LuckPerms для POHMELIECRAFT. Выполняется командой /kcore lpsetup
+# Группы: default(Игрок) < vip < premium < kuzya < media = moderator (как КУЗЯ + свои права) < admin
+lp creategroup vip
+lp creategroup premium
+lp creategroup kuzya
+lp creategroup media
+lp creategroup moderator
+lp creategroup admin
+
+lp group default setdisplayname Игрок
+lp group vip setdisplayname Вип
+lp group premium setdisplayname Премиум
+lp group kuzya setdisplayname КУЗЯ
+lp group media setdisplayname Медиа
+lp group moderator setdisplayname Модератор
+lp group admin setdisplayname Админ
+
+lp group vip setweight 10
+lp group premium setweight 20
+lp group kuzya setweight 30
+lp group media setweight 40
+lp group moderator setweight 50
+lp group admin setweight 100
+
+# Наследование: каждая следующая группа получает всё от предыдущей
+lp group premium parent add vip
+lp group kuzya parent add premium
+lp group media parent add kuzya
+lp group moderator parent add kuzya
+lp group admin parent add moderator
+
+# Права уровней привата и привилегий
+lp group vip permission set region.tier.vip true
+lp group premium permission set region.tier.premium true
+lp group kuzya permission set region.tier.kuzya true
+lp group kuzya permission set auction.remote true
+
+# Модератор: мут, временный бан, кик, ваниш, телепорт
+lp group moderator permission set kcore.mute true
+lp group moderator permission set kcore.tempban true
+lp group moderator permission set kcore.kick true
+lp group moderator permission set kcore.vanish true
+lp group moderator permission set kcore.vanish.see true
+lp group moderator permission set kcore.tp true
+lp group moderator permission set kcore.cmdbypass true
+lp group moderator permission set kuzya.guard.alert true
+
+# Админ: всё остальное
+lp group admin permission set kcore.admin true
+lp group admin permission set kcore.ban true
+lp group admin permission set kcore.unban true
+lp group admin permission set kcore.gm true
+lp group admin permission set kcore.speed true
+lp group admin permission set kcore.fly true
+lp group admin permission set kcore.heal true
+lp group admin permission set region.staff true
+lp group admin permission set region.bypass true
+lp group admin permission set shop.admin true
+lp group admin permission set kuzyaspawn.bypass true
+lp group admin permission set kuzyaspawn.admin true
