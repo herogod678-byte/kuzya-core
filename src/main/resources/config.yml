@@ -1,0 +1,116 @@
+# Ссылка на апелляцию в экране бана (потом впишешь свою)
+appeal-link: "ссылка будет позже"
+
+# Сообщение о первом входе игрока
+first-join-message: "&6&l★ &e{player} &fвпервые зашёл на &d&lPOHMELIECRAFT&f.MOM! &7Встречаем!"
+
+# Сообщения при входе игроков с группой Вип и выше (по группам)
+join-messages:
+  vip: "&a[Вип] &f{player} &7зашёл на сервер"
+  premium: "&6[Премиум] &f{player} &7зашёл на сервер"
+  kuzya: "&d&l[КУЗЯ] &f{player} &dзашёл на сервер"
+  media: "&c&l[Медиа] &f{player} &cзашёл на сервер"
+  moderator: "&9&l[Модератор] &f{player} &9на посту"
+  admin: "&4&l[Админ] &f{player} &4в сети"
+
+# Защита новичков от PvP (часы онлайн)
+newbie:
+  hours: 2
+
+# Команды, которые обычным игрокам запрещены полностью (и с префиксами plugin:команда)
+blocked-commands:
+  - pl
+  - plugins
+  - bukkit:pl
+  - bukkit:plugins
+  - op
+  - deop
+  - ping
+  - ver
+  - version
+  - about
+  - icanhasbukkit
+  - help
+  - "?"
+  - me
+  - minecraft:me
+  - tm
+  - teammsg
+  - trigger
+  - list
+  - seed
+  - stop
+  - reload
+  - rl
+  - restart
+  - gamemode
+  - give
+  - kill
+  - execute
+  - data
+  - effect
+  - enchant
+  - clear
+  - gamerule
+  - setworldspawn
+  - spawnpoint
+  - difficulty
+  - whitelist
+  - ban-ip
+  - pardon
+  - pardon-ip
+  - banlist
+  - tellraw
+  - title
+  - summon
+  - fill
+  - setblock
+  - clone
+
+# Команды, которые видны игрокам в подсказке «/» (остальные скрыты). Персонал с kcore.cmdbypass видит всё.
+visible-commands:
+  - spawn
+  - rtp
+  - exit
+  - guides
+  - clan
+  - clans
+  - polet
+  - neuyaz
+  - region
+  - privat
+  - coins
+  - balance
+  - bal
+  - money
+  - baltop
+  - coinpay
+  - ah
+  - menu
+  - trade
+  - duel
+  - pvp
+  - scoreboard
+  - rewards
+  - msg
+  - tell
+  - w
+  - r
+  - reply
+  - login
+  - l
+  - register
+  - reg
+  - changepassword
+  - logout
+  - sb
+  - board
+  - bal
+  - клан
+  - меню
+  - дуэль
+  - обмен
+  - награды
+
+# Команды, которые нельзя использовать в муте
+muted-blocked-commands: [msg, tell, w, r, reply, me, say, mail, trade]
